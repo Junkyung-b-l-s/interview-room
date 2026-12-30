@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "kind": "case",
+      "ko": {
+        "topic": "성과",
+        "question": "직접 만든 변화 중 가장 의미 있었던 성과를 말씀해 주세요.",
+        "probe": "바꾸기 전과 비교해서 효과를 어떻게 확인하셨나요?"
+      },
+      "en": {
+        "topic": "Impact",
+        "question": "What was the most meaningful change you personally made at work?",
+        "probe": "Which baseline did you use to measure the impact?"
+      }
+    },
+    {
+      "kind": "why",
+      "ko": {
+        "topic": "지원 동기",
+        "question": "지금 이 역할에 지원한 이유가 무엇인가요?",
+        "probe": "최근의 어떤 경험이 이 선택에 가장 큰 영향을 줬나요?"
+      },
+      "en": {
+        "topic": "Motivation",
+        "question": "Why are you interested in this role now?",
+        "probe": "Which recent experience had the most influence on your choice?"
+      }
+    },
+    {
+      "kind": "case",
+      "ko": {
+        "topic": "의사결정",
+        "question": "의견이 다른 동료들과 함께 어려운 결정을 내린 경험을 들려주세요.",
+        "probe": "반대하던 동료가 수긍한 근거는 무엇이었나요?"
+      },
+      "en": {
+        "topic": "Decision-making",
+        "question": "Tell me about a difficult decision you made with colleagues who disagreed.",
+        "probe": "What evidence changed the mind of a colleague who disagreed?"
+      }
+    },
+    {
+      "kind": "design",
+      "ko": {
+        "topic": "우선순위",
+        "question": "한정된 인력으로 여러 요청을 받으면 어떤 기준으로 먼저 할 일을 정하시겠어요?",
+        "probe": "첫 선택이 잘못됐다는 신호는 무엇일까요?"
+      },
+      "en": {
+        "topic": "Priorities",
+        "question": "How would you prioritize competing requests with a small team?",
+        "probe": "What signal would tell you to change your first choice?"
+      }
+    },
+    {
+      "kind": "case",
+      "ko": {
+        "topic": "실패와 학습",
+        "question": "기대한 결과가 나오지 않았던 프로젝트에서 무엇을 배우셨나요?",
+        "probe": "같은 문제가 반복되지 않도록 무엇을 바꾸셨나요?"
+      },
+      "en": {
+        "topic": "Learning",
+        "question": "What did you learn from a project that fell short?",
+        "probe": "What did you change to prevent the problem recurring?"
+      }
+    },
+    {
+      "kind": "closing",
+      "ko": {
+        "topic": "마지막 질문",
+        "question": "이 역할에 대해 더 알고 싶은 점이 있으신가요?",
+        "probe": "그 정보가 합류 후 계획에 어떤 영향을 줄까요?"
+      },
+      "en": {
+        "topic": "Your questions",
+        "question": "What would you like to know about this role?",
+        "probe": "How would that information shape your plans after joining?"
+      }
+    }
+  ]
+}

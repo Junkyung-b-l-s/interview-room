@@ -1,0 +1,18 @@
+{
+  "type": "client",
+  "name": "record_answer",
+  "description": "Call once after each answer before speaking. Stores feedback in the local app and returns PROBE, NEXT, FINISH or WAIT. Only the app chooses the next stage.",
+  "expects_response": true,
+  "response_timeout_secs": 6,
+  "pre_tool_speech": "off",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "tip": {
+        "type": "string",
+        "description": "One specific improvement for this answer, under 80 characters. Use the interview language. Do not quote or identify the speaker."
+      }
+    },
+    "required": ["tip"]
+  }
+}
